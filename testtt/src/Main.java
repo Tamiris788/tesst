@@ -1,15 +1,22 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+//        Doll dollCleo = new Doll("Monster High", 2010, 15000);
+//        System.out.println(dollCleo.franchise);
+//        System.out.println(dollCleo.year);
+//        System.out.println(dollCleo.price);
+//
+//        Doll dollKen = new Doll("Barbie", 2013, 150);
+//        System.out.println(dollKen.franchise);
+//        System.out.println(dollKen.year);
+//        System.out.println(dollKen.price);
+        Doll dollMerey = new Doll();
+        dollMerey.setfranchise("Shymkent");
+        System.out.println(dollMerey.getfranchise);
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        dollMerey.setyear(2009);
+        System.out.println(dollMerey.geyear);
+
+        dollMerey.setprice(8);
+        System.out.println(dollMerey.geprice);
     }
 }
